@@ -1,6 +1,6 @@
 # Awesome AI Video Prompts
 
-32 English shot briefs for product ads, short films and campaign photography. Pick a shot below, copy the blockquote into a studio, or send the accompanying JSON with your own ClipRelay AI API key. No reference assets are required.
+33 English shot briefs for product ads, short films and campaign photography. Pick a shot below, copy the blockquote into a studio, or send the accompanying JSON with your own ClipRelay AI API key. No reference assets are required.
 
 [Explore showcases](https://cliprelayai.com/showcases) · [Estimate a budget](https://cliprelayai.com/calculator) · [Open the video studio](https://cliprelayai.com/video) · [Open the image studio](https://cliprelayai.com/image)
 
@@ -46,6 +46,7 @@ Shot | Model | Format | Estimated USD
 [Pepper mill in use](prompts/ecommerce-product-videos.md#pepper-mill-in-use) | Kling 4.0 | 9:16 · 1080p · 5 s | $0.94
 [Glaze reveal](prompts/ecommerce-product-videos.md#glaze-reveal) | Wan 3.0 | 9:16 · 720p · 5 s | $0.26
 [Scarf styling demo](prompts/ecommerce-product-videos.md#scarf-styling-demo) | Seedance 2.5 | 9:16 · 1080p · 5 s | $2.35
+[Spice bottle shadow](prompts/ecommerce-product-videos.md#spice-bottle-shadow) | Wan 3.0 | 9:16 · 720p · 5 s | $0.26
 
 ### [Cinematic short films](prompts/cinematic-short-films.md)
 

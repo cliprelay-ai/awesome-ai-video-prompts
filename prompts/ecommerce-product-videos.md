@@ -165,3 +165,23 @@ Keep the product inside the center crop. Add platform captions after checking th
   "prompt": "A presenter in a plain white shirt faces a phone on a tripod. Start with a rust silk scarf already looped around the neck. The presenter slides the loose knot to one side and releases the ends. Show the fabric settling in window light. Crop from chin to waist, with no speech."
 }
 ```
+
+## Spice bottle shadow
+
+> Place a dark glass spice bottle upright on a pale stone shelf, with two loose leaves behind it. Lock the camera and keep the bottle and its cap still as a thin shadow slides across the wall. Leave clean space above the bottle for copy, and hold the final frame for one second.
+
+[Wan 3.0](https://cliprelayai.com/models/wan-3.0) · 9:16 · 720p · 5 s · **$0.26** · [Showcases](https://cliprelayai.com/showcases)
+
+`POST /v1/video/generations`
+
+```json
+{
+  "model": "wan-3.0",
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "duration": 5,
+  "prompt": "Place a dark glass spice bottle upright on a pale stone shelf, with two loose leaves behind it. Lock the camera and keep the bottle and its cap still as a thin shadow slides across the wall. Leave clean space above the bottle for copy, and hold the final frame for one second."
+}
+```
+
+Choose the draft only if the bottle cap stays level, the silhouette holds through the shadow pass, and the upper copy area remains clear in the final frame.
